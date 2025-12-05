@@ -1,10 +1,9 @@
 ﻿Imports MySql.Data.MySqlClient
-Imports System.Data
-Imports System.Data.SqlClient
+
 Public Class Form1
 
 
-    Private conn As New MySqlConnection("server=localhost;userid=root;password=123456;database=employee_db;")
+    Private conn As New MySqlConnection("server=localhost;userid=root;password=root;database=employee_db;")
     Private selectedId As Integer = -1
 
     Private Sub Form1_Load(sender As Object, e As EventArgs) Handles MyBase.Load
@@ -19,12 +18,15 @@ Public Class Form1
 
 
     Private Sub LoadData()
+
         Try
             Dim sql As String = "SELECT id, name, position, salary, department FROM employees WHERE is_deleted = 0"
+
             Dim cmd As New MySqlCommand(sql, conn)
             Dim da As New MySqlDataAdapter(cmd)
             Dim dt As New DataTable()
             da.Fill(dt)
+
             dgvEmployees.DataSource = dt
         Catch ex As Exception
             MessageBox.Show("Error loading data: " & ex.Message)
@@ -168,5 +170,6 @@ Public Class Form1
     Private Sub btnClear_Click(sender As Object, e As EventArgs) Handles btnClear.Click
         ClearFields()
     End Sub
+
 
 End Class

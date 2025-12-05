@@ -45,15 +45,15 @@ Partial Class Form1
         'dgvEmployees
         '
         Me.dgvEmployees.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize
-        Me.dgvEmployees.Location = New System.Drawing.Point(76, 261)
+        Me.dgvEmployees.Location = New System.Drawing.Point(389, 91)
         Me.dgvEmployees.Name = "dgvEmployees"
-        Me.dgvEmployees.Size = New System.Drawing.Size(410, 143)
+        Me.dgvEmployees.Size = New System.Drawing.Size(425, 169)
         Me.dgvEmployees.TabIndex = 0
         '
         'lblName
         '
         Me.lblName.AutoSize = True
-        Me.lblName.Location = New System.Drawing.Point(74, 79)
+        Me.lblName.Location = New System.Drawing.Point(58, 72)
         Me.lblName.Name = "lblName"
         Me.lblName.Size = New System.Drawing.Size(35, 13)
         Me.lblName.TabIndex = 1
@@ -62,7 +62,7 @@ Partial Class Form1
         'lblPosition
         '
         Me.lblPosition.AutoSize = True
-        Me.lblPosition.Location = New System.Drawing.Point(65, 122)
+        Me.lblPosition.Location = New System.Drawing.Point(52, 110)
         Me.lblPosition.Name = "lblPosition"
         Me.lblPosition.Size = New System.Drawing.Size(44, 13)
         Me.lblPosition.TabIndex = 2
@@ -71,7 +71,7 @@ Partial Class Form1
         'Label3
         '
         Me.Label3.AutoSize = True
-        Me.Label3.Location = New System.Drawing.Point(73, 158)
+        Me.Label3.Location = New System.Drawing.Point(60, 152)
         Me.Label3.Name = "Label3"
         Me.Label3.Size = New System.Drawing.Size(36, 13)
         Me.Label3.TabIndex = 3
@@ -80,7 +80,7 @@ Partial Class Form1
         'Label4
         '
         Me.Label4.AutoSize = True
-        Me.Label4.Location = New System.Drawing.Point(47, 194)
+        Me.Label4.Location = New System.Drawing.Point(31, 197)
         Me.Label4.Name = "Label4"
         Me.Label4.Size = New System.Drawing.Size(62, 13)
         Me.Label4.TabIndex = 4
@@ -88,43 +88,43 @@ Partial Class Form1
         '
         'txtName
         '
-        Me.txtName.Location = New System.Drawing.Point(140, 79)
+        Me.txtName.Location = New System.Drawing.Point(118, 65)
         Me.txtName.Name = "txtName"
-        Me.txtName.Size = New System.Drawing.Size(238, 20)
+        Me.txtName.Size = New System.Drawing.Size(244, 20)
         Me.txtName.TabIndex = 5
         '
         'txtPosition
         '
-        Me.txtPosition.Location = New System.Drawing.Point(140, 115)
+        Me.txtPosition.Location = New System.Drawing.Point(118, 103)
         Me.txtPosition.Name = "txtPosition"
-        Me.txtPosition.Size = New System.Drawing.Size(238, 20)
+        Me.txtPosition.Size = New System.Drawing.Size(244, 20)
         Me.txtPosition.TabIndex = 6
         '
         'txtSalary
         '
-        Me.txtSalary.Location = New System.Drawing.Point(140, 155)
+        Me.txtSalary.Location = New System.Drawing.Point(118, 145)
         Me.txtSalary.Name = "txtSalary"
-        Me.txtSalary.Size = New System.Drawing.Size(238, 20)
+        Me.txtSalary.Size = New System.Drawing.Size(244, 20)
         Me.txtSalary.TabIndex = 7
         '
         'txtDepartment
         '
-        Me.txtDepartment.Location = New System.Drawing.Point(140, 191)
+        Me.txtDepartment.Location = New System.Drawing.Point(118, 190)
         Me.txtDepartment.Name = "txtDepartment"
-        Me.txtDepartment.Size = New System.Drawing.Size(238, 20)
+        Me.txtDepartment.Size = New System.Drawing.Size(244, 20)
         Me.txtDepartment.TabIndex = 8
         '
         'txtSearch
         '
-        Me.txtSearch.Location = New System.Drawing.Point(140, 226)
+        Me.txtSearch.Location = New System.Drawing.Point(118, 229)
         Me.txtSearch.Name = "txtSearch"
-        Me.txtSearch.Size = New System.Drawing.Size(238, 20)
+        Me.txtSearch.Size = New System.Drawing.Size(244, 20)
         Me.txtSearch.TabIndex = 14
         '
         'lblSearch
         '
         Me.lblSearch.AutoSize = True
-        Me.lblSearch.Location = New System.Drawing.Point(68, 233)
+        Me.lblSearch.Location = New System.Drawing.Point(52, 236)
         Me.lblSearch.Name = "lblSearch"
         Me.lblSearch.Size = New System.Drawing.Size(41, 13)
         Me.lblSearch.TabIndex = 13
@@ -132,55 +132,62 @@ Partial Class Form1
         '
         'btnAdd
         '
-        Me.btnAdd.Location = New System.Drawing.Point(411, 79)
+        Me.btnAdd.BackColor = System.Drawing.SystemColors.ScrollBar
+        Me.btnAdd.Location = New System.Drawing.Point(389, 62)
         Me.btnAdd.Name = "btnAdd"
-        Me.btnAdd.Size = New System.Drawing.Size(75, 23)
+        Me.btnAdd.Size = New System.Drawing.Size(77, 23)
         Me.btnAdd.TabIndex = 15
         Me.btnAdd.Text = "Add"
-        Me.btnAdd.UseVisualStyleBackColor = True
+        Me.btnAdd.UseVisualStyleBackColor = False
         '
         'btnUpdate
         '
-        Me.btnUpdate.Location = New System.Drawing.Point(411, 112)
+        Me.btnUpdate.BackColor = System.Drawing.SystemColors.ScrollBar
+        Me.btnUpdate.Location = New System.Drawing.Point(472, 62)
         Me.btnUpdate.Name = "btnUpdate"
-        Me.btnUpdate.Size = New System.Drawing.Size(75, 23)
+        Me.btnUpdate.Size = New System.Drawing.Size(77, 23)
         Me.btnUpdate.TabIndex = 16
         Me.btnUpdate.Text = "Update"
-        Me.btnUpdate.UseVisualStyleBackColor = True
+        Me.btnUpdate.UseVisualStyleBackColor = False
         '
         'btnDelete
         '
-        Me.btnDelete.Location = New System.Drawing.Point(411, 155)
+        Me.btnDelete.BackColor = System.Drawing.SystemColors.ScrollBar
+        Me.btnDelete.Location = New System.Drawing.Point(555, 62)
         Me.btnDelete.Name = "btnDelete"
-        Me.btnDelete.Size = New System.Drawing.Size(75, 23)
+        Me.btnDelete.Size = New System.Drawing.Size(77, 23)
         Me.btnDelete.TabIndex = 17
         Me.btnDelete.Text = "Delete"
-        Me.btnDelete.UseVisualStyleBackColor = True
+        Me.btnDelete.UseVisualStyleBackColor = False
         '
         'btnLoad
         '
-        Me.btnLoad.Location = New System.Drawing.Point(411, 191)
+        Me.btnLoad.BackColor = System.Drawing.SystemColors.ScrollBar
+        Me.btnLoad.Location = New System.Drawing.Point(638, 62)
         Me.btnLoad.Name = "btnLoad"
-        Me.btnLoad.Size = New System.Drawing.Size(75, 23)
+        Me.btnLoad.Size = New System.Drawing.Size(77, 23)
         Me.btnLoad.TabIndex = 18
         Me.btnLoad.Text = "Load"
-        Me.btnLoad.UseVisualStyleBackColor = True
+        Me.btnLoad.UseVisualStyleBackColor = False
         '
         'btnClear
         '
-        Me.btnClear.Location = New System.Drawing.Point(411, 223)
+        Me.btnClear.BackColor = System.Drawing.SystemColors.ScrollBar
+        Me.btnClear.Location = New System.Drawing.Point(721, 62)
         Me.btnClear.Name = "btnClear"
-        Me.btnClear.Size = New System.Drawing.Size(75, 23)
+        Me.btnClear.Size = New System.Drawing.Size(77, 23)
         Me.btnClear.TabIndex = 19
         Me.btnClear.Text = "Clear"
-        Me.btnClear.UseVisualStyleBackColor = True
+        Me.btnClear.UseVisualStyleBackColor = False
         '
         'Label1
         '
         Me.Label1.AutoSize = True
-        Me.Label1.Location = New System.Drawing.Point(212, 31)
+        Me.Label1.BackColor = System.Drawing.SystemColors.Info
+        Me.Label1.Font = New System.Drawing.Font("Microsoft Sans Serif", 24.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Label1.Location = New System.Drawing.Point(210, 22)
         Me.Label1.Name = "Label1"
-        Me.Label1.Size = New System.Drawing.Size(133, 13)
+        Me.Label1.Size = New System.Drawing.Size(398, 37)
         Me.Label1.TabIndex = 20
         Me.Label1.Text = "Employee Records System"
         '
@@ -188,7 +195,8 @@ Partial Class Form1
         '
         Me.AutoScaleDimensions = New System.Drawing.SizeF(6.0!, 13.0!)
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
-        Me.ClientSize = New System.Drawing.Size(554, 466)
+        Me.BackColor = System.Drawing.SystemColors.InactiveCaption
+        Me.ClientSize = New System.Drawing.Size(864, 272)
         Me.Controls.Add(Me.Label1)
         Me.Controls.Add(Me.btnClear)
         Me.Controls.Add(Me.btnLoad)
